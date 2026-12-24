@@ -1,8 +1,28 @@
+# 运行时环境（prepare_env.py 建立的虚拟环境）
 .venv/
+venv/
+ENV/
+
+# 运行产物与临时文件
 work/
+*.part
+*.tmp
+*.log
+
+# Python 缓存
 __pycache__/
-*.pyc
-.DS_Store
-Thumbs.db
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本机私有配置（含真实 API key，绝不入库）
 config.json
 voices.json
+.env
+.env.*
+
+# 平台元数据与系统文件
+_user_meta.json
+.DS_Store
+Thumbs.db
