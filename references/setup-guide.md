@@ -157,7 +157,10 @@ SkillHub 发布包**不接受图片文件**，且 4 张 PNG 共占 5.45 MB。
    - `assets/reference/cover-base-3x4.png`
    - `vendor/assets/drawing-hand.png`
 2. 记下「资源根 URL」——即拼上上面相对路径后能直接下载到文件的那个前缀，
-   例如 GitHub Release 形如 `https://github.com/<owner>/<repo>/releases/download/<tag>`。
+   例如 GitHub Release 形如 `https://github.com/<owner>/<repo>/releases/download/<tag>`；
+   用 GitHub raw 时，推荐把分支名换成具体 commit SHA
+   （`https://raw.githubusercontent.com/<owner>/<repo>/<commit-sha>`），
+   既避开 CDN 缓存旧文件，也保证下载内容与 `manifest.json` 的 SHA-256 永久对应。
 3. 把该 URL 写进技能详情页说明，或引导用户设为 `WHITEBOARD_ASSETS_BASE_URL`。
    包内**不写死任何仓库地址**，避免绑定特定账号或触发包外资源检测。
 

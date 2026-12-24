@@ -57,8 +57,12 @@ def download_one(url: str, dest: Path, entry: dict, retries: int = 2) -> bool:
     part = dest.with_name(dest.name + ".part")
     last_err = ""
     for attempt in range(retries + 1):
+        req_url = url
+        if attempt > 0 and url.startswith(("http://", "https://")):
+            sep = "&" if "?" in url else "?"
+            req_url = f"{url}{sep}wb_cache={int(time.time())}_{attempt}"
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "whiteboard-video-assets/1.0"})
+            req = urllib.request.Request(req_url, headers={"User-Agent": "whiteboard-video-assets/1.0"})
             with urllib.request.urlopen(req, timeout=90) as resp, part.open("wb") as out:
                 shutil.copyfileobj(resp, out)
             ok, why = verify(part, entry)
