@@ -1,0 +1,42 @@
+【标题】3 个候选：
+1. xxxx
+2. xxxx
+3. xxxx
+============
+【抖音简介】
+xxxx
+【抖音标签】
+#xxxx #xxxx #xxxx #xxxx
+============
+【视频号简介】
+xxxx。
+【视频号标签】
+#xxxx #xxxx
+============
+【小红书简介】
+xxxx
+【小红书标签】
+#xxxx #xxxx #xxxx #xxxx #xxxx #xxxx #xxxx #xxxx
+============
+【朋友圈简介】
+xxxx
+xxxx
+xxxx
+xxxx
+xxxx
+xxxx
+【朋友圈标签】
+（未生成）
+============
+【视频元信息】
+文件: xxxx.mp4
+路径: <技能目录>/work/outputs/YYYYMMDD-NNN/xxxx.mp4
+时长: xxxxs
+大小: xxxx MB
+分辨率: 1080x1920
+帧率: 60fps
+TTS 音色: <你的音色名> (cosyvoice-v3.5-plus-<音色名>-<hash>...)
+幕数: x
+每幕画面数: x
+生成时间: xxxx
+文案预览: xxxx

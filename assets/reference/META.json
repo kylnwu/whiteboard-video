@@ -1,0 +1,19 @@
+{
+  "style_id": "wb-sketch-cream",
+  "reference_image": "assets/reference/style-ref-wb-sketch-cream-colour-rich.png",
+  "reference_prompt": "assets/reference/style-ref-wb-sketch-cream-colour-rich.prompt.txt",
+  "reference_sha256": "b5b75d9c8d53c03132ef18780d79d072affb1162ff11162b660c10f3e97aa87b",
+  "reference_bytes": 3498379,
+  "prompt_chars": 12611,
+  "approved_by": "IT用户 (2026-12-02)",
+  "approved_note": "原话：scene-02-colour-rich.png 的效果非常好，就保存这张图片和对应的提示词作为这种风格的参考图",
+  "model": "qwen-image-3.0-pro",
+  "canvas": "9:16 1080x1920",
+  "targets": {
+    "彩色像素占比": "45~55%",
+    "饱和中位": "65~72",
+    "色相桶": "<=4",
+    "墨迹占比": "12~18%",
+    "细线占比": "<=40%"
+  }
+}

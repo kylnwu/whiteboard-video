@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "active_voice": "my_voice",
+  "voices": {
+    "my_voice": {
+      "label": "我的克隆音色",
+      "prefix": "my_voice",
+      "voice_id": "<CosyVoice 音色 ID，形如 cosyvoice-v3.5-plus-<音色名>-<32位hash>>",
+      "model": "cosyvoice-v3.5-plus",
+      "status": "ready"
+    }
+  }
+}

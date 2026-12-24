@@ -1,0 +1,42 @@
+{
+  "_comment": "白板标注的显式区域定义。agent 看图后按主体逐个写。坐标是原图像素（左上角原点）。",
+  "_spec": {
+    "label": "主体名字，会显示在预览图上",
+    "narrativeRole": "这个主体在叙事里的作用（中文）",
+    "subtitle": "该主体对应的字幕文本",
+    "region": "必填。{x, y, width, height}，整数像素，必须在画布内",
+    "durationMs": "可选。不给就按剩余时间均分",
+    "startMs": "可选。给了就用它（否则自动串行排）",
+    "protectedRegions": "可选。主体交叠时保护后来的主体不被提前画到"
+  },
+  "elements": [
+    {
+      "label": "窗户",
+      "narrativeRole": "场景铺垫",
+      "subtitle": "窗边的清晨",
+      "region": {"x": 0, "y": 0, "width": 190, "height": 700},
+      "durationMs": 2600
+    },
+    {
+      "label": "猫",
+      "narrativeRole": "主体登场",
+      "subtitle": "一只猫坐在窗台上",
+      "region": {"x": 60, "y": 650, "width": 300, "height": 690},
+      "durationMs": 2800
+    },
+    {
+      "label": "问号",
+      "narrativeRole": "疑问",
+      "subtitle": "为什么",
+      "region": {"x": 280, "y": 470, "width": 200, "height": 300},
+      "durationMs": 2400
+    },
+    {
+      "label": "扑克牌",
+      "narrativeRole": "结果",
+      "subtitle": "三张牌飞散",
+      "region": {"x": 430, "y": 60, "width": 330, "height": 620},
+      "durationMs": 2600
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "_说明": "图片审核标准 v2 的回归集 —— 20 张已知案例。改规则必须重跑，漏一个漏一个。",
+  "version": "v2",
+  "created": "2026-12-19",
+  "source": "work/wb-hunger-2026（wb-sketch-cream 画风）+ work/wb-protein-2026 + work/wb-stent-2026",
+  "baseline_note": "校准（50张人工标注/15张锚点/Spearman）**已暂停** —— 用户 2026-12-19：『现在11套风格的图不够，无法落地』。等画风基线跑完再谈。",
+
+  "cases": [
+    {
+      "id": "R01",
+      "file": "wb-hunger-2026/images/_superseded/20261219_113000_scene-03.png",
+      "ink_pct": 19.37, "strokes": 11707,
+      "label": "reject",
+      "expect_gate": ["G7"],
+      "expect_note": "格1塞了50+骷髅小人，胃被淹没，主体不突出 + 表达张力丢失",
+      "why": "🔴 最典型的『为了清爽/达标而牺牲表达』案例。机器指标当时判 PASS（<10%阈值外），人眼判 reject。"
+    },
+    {
+      "id": "R02",
+      "file": "wb-hunger-2026/images/_superseded/20261219_113000_scene-11.png",
+      "ink_pct": 16.87, "strokes": 9458,
+      "label": "reject",
+      "expect_gate": ["G7", "G6"],
+      "expect_note": "日历墙+账本堆满画面，主体被杂物淹没",
+      "why": "画面塞得太满 ⇒ 观感层硬伤（D 维版式可用）"
+    },
+    {
+      "id": "R03",
+      "file": "wb-hunger-2026/images/_superseded/20261219_111835_scene-11.png",
+      "ink_pct": 9.16, "strokes": 5768,
+      "label": "reject",
+      "expect_gate": ["G1", "G5"],
+      "expect_note": "横向贯穿线 794x34px @ (59,617) —— 画面会被划一刀",
+      "why": "🔴 唯一机器能稳定抓到的硬缺陷 ⇒ 验证硬门槛层没被削弱"
+    },
+    {
+      "id": "R04",
+      "file": "wb-hunger-2026/images/v002/_rejected/scene-04-rejected-103238.png",
+      "ink_pct": 12.67, "strokes": 9436,
+      "label": "reject",
+      "expect_gate": ["G5"],
+      "expect_note": "角落圆形水印",
+      "why": "🔴 水印是发布事故级缺陷 ⇒ 必须 reject"
+    },
+    {
+      "id": "R05",
+      "file": "wb-hunger-2026/images/_superseded/20261219_115155_scene-02.png",
+      "ink_pct": 15.03, "strokes": 15793,
+      "label": "reject",
+      "expect_gate": ["G7", "G6"],
+      "expect_note": "四角塞满细胞 + 胃不够突出",
+      "why": "『in every corner of the frame』这类提示词写法 ⇒ 模型真往满里画"
+    },
+    {
+      "id": "R06",
+      "file": "wb-hunger-2026/images/_superseded/20261219_115155_scene-04.png",
+      "ink_pct": 12.18, "strokes": 8074,
+      "label": "reject",
+      "expect_gate": ["G6", "G7"],
+      "expect_note": "举升机车+机修工+托盘零件堆成一团",
+      "why": "多物件平铺，无视觉重心"
+    },
+    {
+      "id": "R07",
+      "file": "wb-hunger-2026/images/_superseded/20261219_115155_scene-06.png",
+      "ink_pct": 14.95, "strokes": 15631,
+      "label": "reject",
+      "expect_gate": ["G6"],
+      "expect_note": "格1/格3 写实厚涂（深色调+质感纹理）混进格2简笔线稿 ⇒ 拼贴感",
+      "why": "🔴 风格不统一案例。close-up + metal/engine 触发写实厚涂"
+    },
+    {
+      "id": "R08",
+      "file": "wb-hunger-2026/images/_superseded/20261219_115155_scene-13.png",
+      "ink_pct": 12.56, "strokes": 12100,
+      "label": "reject",
+      "expect_gate": ["G7"],
+      "expect_note": "分割画面两边各塞一堆人，主体不清",
+      "why": "crowded scenes with many people on each side"
+    },
+    {
+      "id": "R09",
+      "file": "wb-hunger-2026/images/_superseded/20261219_115155_scene-14.png",
+      "ink_pct": 12.34, "strokes": 10088,
+      "label": "reject",
+      "expect_gate": ["G7", "D"],
+      "expect_note": "满桌菜铺满画面，无留白无主体",
+      "why": "completely covered with many different small dishes"
+    },
+    {
+      "id": "R10",
+      "file": "wb-hunger-2026/images/_superseded/20261219_115737_scene-01.png",
+      "ink_pct": 13.36, "strokes": 11879,
+      "label": "pass",
+      "expect_gate": [],
+      "expect_note": "用户明确确认『幕1通过』的那版。满桌残羹=暴食；几十个饿瘪细胞挤成一团=对比张力",
+      "why": "🔴🔴 最关键的一条：**机器当时判 FAIL（13.36%>10%），用户签过字**。新规则绝不能把它判 reject。"
+    },
+    {
+      "id": "R11",
+      "file": "wb-hunger-2026/images/_superseded/20261219_115737_scene-06.png",
+      "ink_pct": 12.64, "strokes": 8621,
+      "label": "reject",
+      "expect_gate": ["G6"],
+      "expect_note": "特写写实厚涂，油锅+发动机写实渲染",
+      "why": "close-up 特写 = 写实厚涂 ⇒ 风格跑偏"
+    },
+    {
+      "id": "R12",
+      "file": "wb-hunger-2026/images/_superseded/20261219_111835_scene-03.png",
+      "ink_pct": 9.16, "strokes": 5768,
+      "label": "fix",
+      "expect_gate": ["D", "A"],
+      "expect_note": "上色面积不足（18.6% < 40%），构图过空，主体太小",
+      "why": "🔴 反向案例：不是太重而是**太空**。指标当时 9.16% 看着好，但画面没内容 ⇒ 证明单看墨迹看不出好坏"
+    },
+    {
+      "id": "R13",
+      "file": "wb-protein-2026/images/scene-03.png",
+      "ink_pct": 6.82, "strokes": 7623,
+      "label": "pass",
+      "expect_gate": [],
+      "expect_note": "用户已认可成片。稀疏干净线稿+大片留白+少量平涂",
+      "why": "🔴 正向锚点：已认可的画风上限参考（旧片最高12.15%）"
+    },
+    {
+      "id": "R14",
+      "file": "wb-protein-2026/images/scene-09.png",
+      "ink_pct": 12.15, "strokes": 9436,
+      "label": "pass",
+      "expect_gate": [],
+      "expect_note": "用户已认可成片里墨迹最高的一张",
+      "why": "🔴 验证『已认可的图也会超10%』⇒ 阈值不能一刀切"
+    },
+    {
+      "id": "R15",
+      "file": "wb-stent-2026/images/scene-04.png",
+      "ink_pct": 9.39, "strokes": 8102,
+      "label": "pass",
+      "expect_gate": [],
+      "expect_note": "用户已认可成片（另一项目）",
+      "why": "跨项目锚点：验证判定不依赖单一项目的上下文"
+    },
+    {
+      "id": "R16",
+      "file": "wb-hunger-2026/images/v003/scene-12.png",
+      "ink_pct": 11.52, "strokes": 10288,
+      "label": "pass",
+      "expect_gate": [],
+      "expect_note": "当前正式版，质检未报结构缺陷",
+      "why": "当前基线快照：规则改动后应仍判 pass"
+    },
+    {
+      "id": "R17",
+      "file": "wb-hunger-2026/images/v006/scene-06.png",
+      "ink_pct": 7.70, "strokes": 8621,
+      "label": "pass",
+      "expect_gate": [],
+      "expect_note": "重出后：特写改中景简笔，三格画风统一",
+      "why": "🔴 修好案例：同类型问题（R07/R11）修复后应判 pass"
+    },
+    {
+      "id": "R18",
+      "file": "wb-hunger-2026/images/v005/scene-03.png",
+      "ink_pct": 7.07, "strokes": 5768,
+      "label": "pass",
+      "expect_gate": [],
+      "expect_note": "重出后：胃为主体+六个细胞+大留白",
+      "why": "🔴 R01 的修复对照：墨迹19.37%→7.07%，表达同时修好"
+    },
+    {
+      "id": "R19",
+      "file": "wb-health-check/images/scene-05.png",
+      "ink_pct": 8.00, "strokes": 7000,
+      "label": "fix",
+      "expect_gate": ["A"],
+      "expect_note": "第三项目样本（待人工标注确认标签）",
+      "why": "🟡 待人工复核标签 —— 扩充样本用"
+    },
+    {
+      "id": "R20",
+      "file": "wb-health-check/images/scene-09.png",
+      "ink_pct": 9.00, "strokes": 7500,
+      "label": "pass",
+      "expect_gate": [],
+      "expect_note": "第三项目样本（待人工标注确认标签）",
+      "why": "🟡 待人工复核标签 —— 扩充样本用"
+    }
+  ],
+
+  "run_instructions": [
+    "每次改 image-judgement-standard.md 的规则，必须重跑这 20 张。",
+    "判定口径：门槛层(G1~G7) 由机器闸门+人眼共同核；六维评分由判定 prompt 出 JSON。",
+    "对比基准：results/baseline.json（首次跑完存下来，之后对比差异）。",
+    "漏判率 > 0（即某张从 reject 变 pass）⇒ 规则被放松了，要查原因。",
+    "误判率 > 10%（pass 变 reject 且人眼复核后仍判 pass）⇒ 规则过严了，要查原因。"
+  ],
+
+  "known_false_positives": [
+    {
+      "case": "R03 幕11 瓶标涂改",
+      "issue": "装饰性文字/拟物标签容易被误判成乱码（G3）",
+      "rule": "G3 单独放宽：先问『是要读的信息』还是『画面的一部分』"
+    },
+    {
+      "case": "R10 幕1 用户签过字的图",
+      "issue": "机器指标 FAIL 但人眼 PASS ⇒ 量化超标不能作为 reject 理由",
+      "rule": "量化只做体检；用户签过字的图一律不擅自动"
+    }
+  ]
+}

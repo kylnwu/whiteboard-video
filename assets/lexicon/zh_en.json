@@ -1,0 +1,1558 @@
+{
+  "_readme": [
+    "通用中英词典 —— L1：纯语言翻译，跨领域成立。",
+    "「齿轮」→gear 对任何文案都对；「热量」→??? 不是翻译，是领域判断，不该在这里。",
+    "领域知识（meaning 里的实体该画什么）放工程目录 work/<name>/lexicon.json（L2）。",
+    "检查器优先级：L2 > L1。",
+    "维护：加词只加直接译名，不加『该画什么』的判断。"
+  ],
+  "version": "2026-12-09",
+  "zh_en": {
+    "人": [
+      "man",
+      "woman",
+      "person",
+      "figure",
+      "people",
+      "player",
+      "worker"
+    ],
+    "男人": [
+      "man",
+      "men"
+    ],
+    "女人": [
+      "woman",
+      "women"
+    ],
+    "老人": [
+      "old man",
+      "older man",
+      "elderly",
+      "old woman",
+      "older woman"
+    ],
+    "年轻人": [
+      "young man",
+      "young woman",
+      "younger",
+      "young"
+    ],
+    "身体": [
+      "body",
+      "torso",
+      "human"
+    ],
+    "人体": [
+      "human body",
+      "body outline",
+      "body"
+    ],
+    "轮廓": [
+      "outline",
+      "silhouette",
+      "contour"
+    ],
+    "示意图": [
+      "diagram",
+      "schematic",
+      "outline",
+      "drawn",
+      "chart"
+    ],
+    "剖面": [
+      "cross-section",
+      "cutaway",
+      "section"
+    ],
+    "头部": [
+      "head",
+      "skull"
+    ],
+    "大脑": [
+      "brain"
+    ],
+    "心脏": [
+      "heart"
+    ],
+    "肾": [
+      "kidney",
+      "kidneys"
+    ],
+    "肝": [
+      "liver"
+    ],
+    "胃": [
+      "stomach"
+    ],
+    "肠": [
+      "intestine",
+      "gut"
+    ],
+    "肠胃": [
+      "stomach",
+      "intestine",
+      "gut"
+    ],
+    "骨骼": [
+      "bone",
+      "skeleton"
+    ],
+    "关节": [
+      "joint"
+    ],
+    "肌肉": [
+      "muscle",
+      "muscle fibre",
+      "muscle bundle",
+      "muscle mass",
+      "red muscle",
+      "muscle fiber",
+      "bicep",
+      "tricep",
+      "muscle amount",
+      "lean meat",
+      "red muscle tissue"
+    ],
+    "脂肪": [
+      "fat",
+      "fat cell",
+      "adipose",
+      "yellow fat",
+      "fat layer"
+    ],
+    "水": [
+      "water",
+      "glass of water"
+    ],
+    "水份": [
+      "water",
+      "droplet"
+    ],
+    "水分": [
+      "water",
+      "droplet"
+    ],
+    "血": [
+      "blood"
+    ],
+    "蛋白": [
+      "protein"
+    ],
+    "蛋白质": [
+      "protein"
+    ],
+    "免疫细胞": [
+      "immune cell",
+      "antibody",
+      "white cell",
+      "shield",
+      "cell",
+      "immune cells",
+      "white blood cell",
+      "white cells"
+    ],
+    "细胞": [
+      "cell"
+    ],
+    "心跳": [
+      "heart",
+      "beating"
+    ],
+    "肝糖原": [
+      "glycogen",
+      "liver"
+    ],
+    "合成": [
+      "synthesis",
+      "muscle fibre",
+      "muscle fiber",
+      "fibre joining",
+      "fiber joining"
+    ],
+    "代谢": [
+      "metabolism",
+      "burning",
+      "energy"
+    ],
+    "耗能": [
+      "using energy"
+    ],
+    "省电模式": [
+      "power saving",
+      "low power",
+      "battery",
+      "ember"
+    ],
+    "合成阻抗": [
+      "absorbed",
+      "stopped short",
+      "blocked"
+    ],
+    "体重秤": [
+      "scale",
+      "weighing",
+      "dial",
+      "needle",
+      "weighing scale"
+    ],
+    "秤": [
+      "scale",
+      "weighing"
+    ],
+    "指针": [
+      "needle",
+      "dial"
+    ],
+    "仪表": [
+      "gauge",
+      "meter",
+      "dial"
+    ],
+    "镜子": [
+      "mirror"
+    ],
+    "手机": [
+      "phone",
+      "smartphone",
+      "screen"
+    ],
+    "电池": [
+      "battery"
+    ],
+    "低电量": [
+      "low battery",
+      "battery",
+      "battery icon",
+      "empty battery",
+      "low-power"
+    ],
+    "开关": [
+      "switch",
+      "toggle",
+      "dial"
+    ],
+    "旋钮": [
+      "dial",
+      "knob",
+      "switch"
+    ],
+    "阀门": [
+      "valve"
+    ],
+    "炉子": [
+      "oven",
+      "stove",
+      "burner",
+      "rectangular device",
+      "device",
+      "box"
+    ],
+    "方盒": [
+      "rectangular device",
+      "rectangular box",
+      "device",
+      "box"
+    ],
+    "圆盘": [
+      "round dial",
+      "dial",
+      "circular dial"
+    ],
+    "火苗": [
+      "flame",
+      "fire",
+      "burner"
+    ],
+    "火焰": [
+      "flame",
+      "fire"
+    ],
+    "箭头": [
+      "arrow"
+    ],
+    "曲线": [
+      "curve",
+      "graph",
+      "line"
+    ],
+    "齿轮": [
+      "gear",
+      "cog",
+      "circle",
+      "circles"
+    ],
+    "传送带": [
+      "conveyor",
+      "belt",
+      "platform",
+      "assembly frame",
+      "frame",
+      "empty frame"
+    ],
+    "组装架": [
+      "assembly frame",
+      "frame",
+      "empty frame",
+      "rectangular frame"
+    ],
+    "燃烧口": [
+      "tray",
+      "burner",
+      "flame",
+      "shallow tray"
+    ],
+    "斜坡": [
+      "slope",
+      "downhill",
+      "gradient",
+      "hill"
+    ],
+    "饼图": [
+      "pie",
+      "pie chart"
+    ],
+    "扇区": [
+      "slice",
+      "sector",
+      "pie"
+    ],
+    "印章": [
+      "seal",
+      "stamp"
+    ],
+    "文件": [
+      "document",
+      "sheet",
+      "paper"
+    ],
+    "指南": [
+      "guide",
+      "document",
+      "sheet",
+      "paper"
+    ],
+    "卫健委": [
+      "seal",
+      "official sheet",
+      "document"
+    ],
+    "拐杖": [
+      "cane",
+      "walking stick",
+      "crutch",
+      "walking frame"
+    ],
+    "轮椅": [
+      "wheelchair"
+    ],
+    "助行器": [
+      "walker",
+      "walking frame"
+    ],
+    "石膏": [
+      "cast",
+      "bandage"
+    ],
+    "绷带": [
+      "bandage",
+      "plaster"
+    ],
+    "被子": [
+      "blanket"
+    ],
+    "床": [
+      "bed",
+      "couch"
+    ],
+    "椅子": [
+      "chair"
+    ],
+    "桌": [
+      "desk",
+      "table"
+    ],
+    "桌子": [
+      "table",
+      "desk"
+    ],
+    "电视": [
+      "television",
+      "tv",
+      "screen"
+    ],
+    "屏幕": [
+      "screen",
+      "monitor",
+      "television"
+    ],
+    "冰箱": [
+      "refrigerator",
+      "fridge"
+    ],
+    "柜子": [
+      "cabinet",
+      "cupboard",
+      "shelf"
+    ],
+    "橱柜": [
+      "cupboard",
+      "cabinet"
+    ],
+    "台阶": [
+      "step",
+      "stair",
+      "steps"
+    ],
+    "楼梯": [
+      "stair",
+      "staircase",
+      "steps"
+    ],
+    "扶手": [
+      "handrail",
+      "banister",
+      "railing"
+    ],
+    "地铁": [
+      "subway",
+      "train",
+      "carriage"
+    ],
+    "座位": [
+      "seat",
+      "bench"
+    ],
+    "车厢": [
+      "carriage",
+      "car"
+    ],
+    "托盘": [
+      "pallet",
+      "tray"
+    ],
+    "盘": [
+      "plate",
+      "dish"
+    ],
+    "盘子": [
+      "plate",
+      "dish"
+    ],
+    "餐盘": [
+      "plate",
+      "dish"
+    ],
+    "碗": [
+      "bowl"
+    ],
+    "杯": [
+      "glass",
+      "cup"
+    ],
+    "杯子": [
+      "glass",
+      "cup",
+      "glass of water"
+    ],
+    "玻璃杯": [
+      "glass"
+    ],
+    "水杯": [
+      "glass",
+      "cup",
+      "glass of water",
+      "water glass"
+    ],
+    "罐": [
+      "jar",
+      "tin",
+      "can"
+    ],
+    "盒子": [
+      "box",
+      "carton"
+    ],
+    "食物": [
+      "food",
+      "meal",
+      "porridge",
+      "rice"
+    ],
+    "肉": [
+      "meat",
+      "lean meat",
+      "red meat"
+    ],
+    "瘦肉": [
+      "lean meat",
+      "red meat",
+      "meat",
+      "piece of meat",
+      "meat piece"
+    ],
+    "蛋": [
+      "egg"
+    ],
+    "奶": [
+      "milk"
+    ],
+    "糖": [
+      "sugar",
+      "jar"
+    ],
+    "油": [
+      "oil",
+      "bottle"
+    ],
+    "方糖": [
+      "sugar cube",
+      "sugar"
+    ],
+    "咸菜": [
+      "pickled",
+      "pickles",
+      "pickle"
+    ],
+    "白粥": [
+      "porridge",
+      "congee",
+      "bowl of porridge"
+    ],
+    "蛋白粉": [
+      "protein powder",
+      "tin",
+      "jar"
+    ],
+    "裤": [
+      "trousers",
+      "pants"
+    ],
+    "裤子": [
+      "trousers",
+      "pants"
+    ],
+    "衣服": [
+      "clothing",
+      "trousers",
+      "shirt"
+    ],
+    "毛巾": [
+      "towel"
+    ],
+    "笔记本": [
+      "notebook"
+    ],
+    "哑铃": [
+      "dumbbell"
+    ],
+    "杠铃": [
+      "barbell",
+      "dumbbell"
+    ],
+    "书": [
+      "book"
+    ],
+    "皮筋": [
+      "rubber band",
+      "elastic band"
+    ],
+    "橡皮筋": [
+      "rubber band",
+      "elastic band"
+    ],
+    "图": [
+      "diagram",
+      "chart",
+      "graph"
+    ],
+    "表": [
+      "chart",
+      "table",
+      "gauge"
+    ],
+    "线": [
+      "line",
+      "curve"
+    ],
+    "块": [
+      "block",
+      "cube",
+      "brick"
+    ],
+    "砖": [
+      "brick",
+      "block"
+    ],
+    "角": [
+      "corner"
+    ],
+    "圈": [
+      "ring",
+      "circle",
+      "loop"
+    ],
+    "环": [
+      "ring",
+      "circle",
+      "loop"
+    ],
+    "人偶": [
+      "figure",
+      "silhouette"
+    ],
+    "形象": [
+      "figure",
+      "silhouette"
+    ],
+    "图标": [
+      "icon"
+    ],
+    "表格": [
+      "table",
+      "chart"
+    ],
+    "印": [
+      "seal",
+      "stamp"
+    ],
+    "垫": [
+      "belt",
+      "mat"
+    ],
+    "卡车": [
+      "truck"
+    ],
+    "箱": [
+      "box",
+      "carton"
+    ],
+    "桶": [
+      "barrel",
+      "drum",
+      "bucket"
+    ],
+    "塑料袋": [
+      "plastic bag"
+    ],
+    "袋": [
+      "bag"
+    ],
+    "筷子": [
+      "chopsticks"
+    ],
+    "瓷砖": [
+      "tile",
+      "tiled floor"
+    ],
+    "地砖": [
+      "tile",
+      "tiled floor"
+    ],
+    "示意": [
+      "diagram",
+      "schematic",
+      "drawn"
+    ],
+    "手臂": [
+      "arm",
+      "arms"
+    ],
+    "手臂对比": [
+      "arm",
+      "arms"
+    ],
+    "大腿": [
+      "thigh",
+      "thighs"
+    ],
+    "对比": [
+      "beside",
+      "against",
+      "compared",
+      "pair"
+    ],
+    "两个": [
+      "two",
+      "pair"
+    ],
+    "三个": [
+      "three"
+    ],
+    "肌肉束": [
+      "muscle",
+      "muscle bundle",
+      "muscle fibre"
+    ],
+    "蛋白块": [
+      "protein block",
+      "protein cube",
+      "protein"
+    ],
+    "红块": [
+      "red block",
+      "red"
+    ],
+    "对比图": [
+      "diagram",
+      "chart"
+    ],
+    "圆形": [
+      "circle",
+      "ring",
+      "round"
+    ],
+    "箭头指向": [
+      "arrow"
+    ],
+    "人形": [
+      "figure",
+      "silhouette",
+      "person"
+    ],
+    "空": [
+      "empty"
+    ],
+    "满": [
+      "full",
+      "filled"
+    ],
+    "轮": [
+      "wheel"
+    ],
+    "椅": [
+      "chair"
+    ],
+    "水瓶": [
+      "bottle",
+      "flask"
+    ],
+    "点滴": [
+      "droplet"
+    ],
+    "脂肪层": [
+      "fat layer",
+      "fat",
+      "yellow band"
+    ],
+    "黄色": [
+      "yellow"
+    ],
+    "红色": [
+      "red"
+    ],
+    "白色": [
+      "white"
+    ],
+    "金色": [
+      "golden",
+      "gold"
+    ],
+    "金黄": [
+      "golden",
+      "gold"
+    ],
+    "灰": [
+      "grey",
+      "gray"
+    ],
+    "白": [
+      "white"
+    ],
+    "盛满": [
+      "full",
+      "filled"
+    ],
+    "装满": [
+      "full",
+      "filled"
+    ],
+    "一盒": [
+      "carton",
+      "box"
+    ],
+    "篝火": [
+      "campfire",
+      "fire",
+      "flame"
+    ],
+    "头": [
+      "head",
+      "skull"
+    ],
+    "屋": [
+      "house"
+    ],
+    "房屋": [
+      "house"
+    ],
+    "砖块": [
+      "brick",
+      "block"
+    ],
+    "膝盖": [
+      "knee",
+      "knees"
+    ],
+    "碎点": [
+      "particles",
+      "fragments"
+    ],
+    "碎片": [
+      "particles",
+      "fragments",
+      "pieces",
+      "specks",
+      "amino-acid specks"
+    ],
+    "油桶": [
+      "barrel",
+      "drum",
+      "bucket"
+    ],
+    "环形": [
+      "ring",
+      "circle"
+    ],
+    "只剩": [
+      "only",
+      "single"
+    ],
+    "一堆": [
+      "pile"
+    ],
+    "一片": [
+      "slice"
+    ],
+    "一口": [
+      "bite"
+    ],
+    "水滴": [
+      "droplet",
+      "water drop",
+      "drip"
+    ],
+    "薯片": [
+      "chip",
+      "crisp"
+    ],
+    "秤盘": [
+      "scale"
+    ],
+    "药瓶": [
+      "bottle",
+      "jar",
+      "medicine"
+    ],
+    "创可贴": [
+      "plaster",
+      "bandage",
+      "band-aid"
+    ],
+    "时钟": [
+      "clock"
+    ],
+    "体温计": [
+      "thermometer"
+    ],
+    "电表": [
+      "gauge",
+      "meter",
+      "battery"
+    ],
+    "钱包": [
+      "wallet"
+    ],
+    "轮子": [
+      "wheel"
+    ],
+    "弹簧": [
+      "spring"
+    ],
+    "树根": [
+      "root",
+      "roots"
+    ],
+    "卷尺": [
+      "measuring tape",
+      "tape measure"
+    ],
+    "体温": [
+      "body",
+      "torso"
+    ],
+    "人体剖面图": [
+      "human body outline",
+      "body outline",
+      "cross-section",
+      "anatomical",
+      "body diagram"
+    ],
+    "剖面图": [
+      "cross-section",
+      "cutaway",
+      "anatomical"
+    ],
+    "肌肉纤维": [
+      "muscle fibre",
+      "muscle fiber",
+      "muscle strand"
+    ],
+    "红色肌肉纤维": [
+      "red muscle fibre",
+      "red muscle fiber",
+      "muscle fibre"
+    ],
+    "黄色脂肪层": [
+      "fat layer",
+      "yellow fat",
+      "fat"
+    ],
+    "糖罐": [
+      "jar of sugar",
+      "sugar jar",
+      "jar"
+    ],
+    "油瓶": [
+      "bottle of oil",
+      "oil bottle",
+      "bottle"
+    ],
+    "鸡蛋": [
+      "egg",
+      "eggs",
+      "egg carton"
+    ],
+    "油锅": [
+      "pan",
+      "wok"
+    ],
+    "电脑": [
+      "laptop"
+    ],
+    "饼干": [
+      "biscuit",
+      "cookie",
+      "cracker"
+    ],
+    "洗手池": [
+      "sink",
+      "basin"
+    ],
+    "拖鞋": [
+      "slipper",
+      "slippers"
+    ],
+    "地铁座位": [
+      "subway seat",
+      "train seat",
+      "bench",
+      "seats"
+    ],
+    "买手": [
+      "grocery bag",
+      "shopping bag"
+    ],
+    "空调": [
+      "air conditioner",
+      "aircon"
+    ],
+    "风扇": [
+      "fan"
+    ],
+    "暖水瓶": [
+      "thermos",
+      "flask"
+    ],
+    "抽屉": [
+      "drawer"
+    ],
+    "体重下降": [
+      "scale",
+      "weighing"
+    ],
+    "空腹": [
+      "empty plate",
+      "empty bowl"
+    ],
+    "胃袋": [
+      "stomach"
+    ],
+    "肠道": [
+      "intestine"
+    ],
+    "火柴": [
+      "match",
+      "flame"
+    ],
+    "刹车": [
+      "brake"
+    ],
+    "油门": [
+      "accelerator",
+      "throttle"
+    ],
+    "仪表盘": [
+      "gauge",
+      "dial",
+      "meter"
+    ],
+    "秤针": [
+      "needle",
+      "dial"
+    ],
+    "弹簧秤": [
+      "spring scale"
+    ],
+    "磅秤": [
+      "scale"
+    ],
+    "助行架": [
+      "walking frame",
+      "walker"
+    ],
+    "轮床": [
+      "stretcher"
+    ],
+    "骨密度": [
+      "bone"
+    ],
+    "鱼油": [
+      "fish oil",
+      "capsule"
+    ],
+    "豆制品": [
+      "tofu",
+      "bean curd"
+    ],
+    "勺": [
+      "spoon"
+    ],
+    "勺子": [
+      "spoon"
+    ],
+    "咖啡": [
+      "coffee"
+    ],
+    "奶昔": [
+      "shake",
+      "smoothie"
+    ],
+    "肌少症": [
+      "muscle"
+    ],
+    "人体轮廓": [
+      "body outline",
+      "human outline",
+      "silhouette"
+    ],
+    "大腿处变薄的红色肌肉": [
+      "thigh muscle drawn in red",
+      "thigh area highlighted",
+      "red muscle block inside the thigh"
+    ],
+    "分解成小颗粒的红色碎点": [
+      "small red particles",
+      "red particles",
+      "breaking down into many small red particles"
+    ],
+    "通向胸口手臂的虚线箭头": [
+      "dotted arrow",
+      "arrow toward the chest and the arms"
+    ],
+    "虚线箭头": [
+      "dotted arrow"
+    ],
+    "红色碎点": [
+      "red particles",
+      "small red particles"
+    ],
+    "红色肌肉": [
+      "red muscle",
+      "muscle drawn in red"
+    ],
+    "自己大腿上被取走的一块肌肉": [
+      "red muscle fibre",
+      "slab of red muscle",
+      "cut slab"
+    ],
+    "白盘子": [
+      "white plate"
+    ],
+    "旁边的刀": [
+      "kitchen knife",
+      "knife"
+    ],
+    "地铁车厢": [
+      "subway carriage",
+      "subway car"
+    ],
+    "头顶的扶手": [
+      "overhead rail"
+    ],
+    "站着的打瞌睡的人": [
+      "man standing",
+      "standing with his shoulders slumped",
+      "head nodding down"
+    ],
+    "满座的乘客": [
+      "other passengers seated",
+      "seats around him occupied",
+      "passengers seated around"
+    ],
+    "沉重的门": [
+      "heavy door"
+    ],
+    "吃力的成年人": [
+      "person in their fifties",
+      "straining with both hands"
+    ],
+    "旁边空着的盘子和蛋白粉罐": [
+      "empty plate",
+      "open jar of protein powder"
+    ],
+    "躺在床上的老人": [
+      "elderly person lying",
+      "lying on a low bed"
+    ],
+    "扶着肩膀的年轻人": [
+      "arms under the older person",
+      "younger person bending over"
+    ],
+    "萎缩的肌肉束": [
+      "red muscle fibres visibly shrunken",
+      "shrunken red muscle"
+    ],
+    "背对着的人": [
+      "seen from behind",
+      "back turned",
+      "back to the viewer"
+    ],
+    "塞进嘴里的手": [
+      "hand raised to his mouth",
+      "pushing a chip into",
+      "to his mouth"
+    ],
+    "藏在身后的薯片袋": [
+      "snack bag",
+      "hidden behind his back",
+      "bag hidden"
+    ],
+    "没动过的饭菜": [
+      "untouched plate",
+      "plate of untouched",
+      "untouched home-cooked food"
+    ],
+    "薯片袋": [
+      "snack bag",
+      "bag of chips",
+      "crinkly snack bag",
+      "snack"
+    ],
+    "饭菜": [
+      "plate of food",
+      "untouched plate",
+      "home-cooked food"
+    ],
+    "盘子里": [
+      "plate"
+    ],
+    "零食袋": [
+      "snack bag",
+      "bag of snacks"
+    ],
+    "零食": [
+      "snack",
+      "chip",
+      "crisp",
+      "bag of snacks"
+    ],
+    "饭": [
+      "plate",
+      "bowl",
+      "rice",
+      "food"
+    ],
+    "喇叭": [
+      "loudspeaker",
+      "speaker",
+      "cone"
+    ],
+    "声音线": [
+      "sound line",
+      "curved lines",
+      "sound wave"
+    ],
+    "空篮子": [
+      "empty basket",
+      "wire basket",
+      "empty wire basket"
+    ],
+    "伸进去空手": [
+      "open palm",
+      "empty hand",
+      "empty fingers"
+    ],
+    "陷进土里的脚印": [
+      "dent",
+      "hollow",
+      "footprint"
+    ],
+    "变细的小腿": [
+      "thinning calf",
+      "thin calf",
+      "thin leg"
+    ],
+    "手臂肌肉束": [
+      "muscle bundle",
+      "bundle of muscle",
+      "muscle strands"
+    ],
+    "搬向中心": [
+      "carried inward",
+      "toward the centre",
+      "toward the center"
+    ],
+    "红色按钮": [
+      "red button",
+      "button"
+    ],
+    "树根纹样": [
+      "tree root",
+      "root pattern",
+      "roots"
+    ],
+    "圆鼓鼓的脂肪细胞": [
+      "fat cell",
+      "plump cell",
+      "rounded sac"
+    ],
+    "经过的手": [
+      "hand passing",
+      "passing hand"
+    ],
+    "旋到低档的开关": [
+      "switch",
+      "toggle",
+      "dial"
+    ],
+    "只亮一个的炉火": [
+      "burner",
+      "lit burner",
+      "burners"
+    ],
+    "被拧小的阀门": [
+      "valve",
+      "valve wheel"
+    ],
+    "厨房秤": [
+      "kitchen scale",
+      "scale"
+    ],
+    "褪色的照片": [
+      "faded photograph",
+      "faded photo",
+      "photograph"
+    ],
+    "打瞌睡的人": [
+      "dozing",
+      "chin dipping",
+      "head nodding"
+    ],
+    "变细的手臂": [
+      "thin arm",
+      "thinner arm"
+    ],
+    "肌肉解剖图": [
+      "anatomy poster",
+      "muscle anatomy",
+      "anatomical diagram"
+    ],
+    "松掉的卷尺": [
+      "measuring tape",
+      "slack tape",
+      "tape measure"
+    ],
+    "被拧小的恒温器": [
+      "thermostat",
+      "dial"
+    ],
+    "缩小的火苗": [
+      "shrinking flame",
+      "flame",
+      "small flame"
+    ],
+    "空盘子": [
+      "empty plate",
+      "untouched plate"
+    ],
+    "纹丝不动的秤": [
+      "scale",
+      "stubborn number",
+      "bathroom scale"
+    ],
+    "被推开的饭碗": [
+      "bowl",
+      "pushed bowl"
+    ],
+    "墙上的钟": [
+      "wall clock",
+      "clock"
+    ],
+    "松垮的裤子": [
+      "trousers",
+      "loose trousers",
+      "waistband"
+    ],
+    "空衣架": [
+      "empty hanger",
+      "hanger"
+    ],
+    "落灰的杠铃": [
+      "barbell",
+      "dumbbell"
+    ],
+    "没被举起的杠铃": [
+      "barbell",
+      "bar"
+    ],
+    "静止的肌纤维": [
+      "muscle fibres",
+      "muscle fibers",
+      "muscle fibre"
+    ],
+    "手绘曲线": [
+      "curve",
+      "drawn curve",
+      "graph"
+    ],
+    "三十岁处的顶点": [
+      "peak",
+      "crest",
+      "highest point"
+    ],
+    "同一扇门": [
+      "same door",
+      "heavy door",
+      "door"
+    ],
+    "两个人": [
+      "two figures",
+      "younger figure",
+      "older"
+    ],
+    "伸出去的两只手": [
+      "two arms",
+      "arms reaching",
+      "reaching arms"
+    ],
+    "掉落的蛋白块": [
+      "protein cube",
+      "falling cube",
+      "cube"
+    ],
+    "盖章文件": [
+      "red seal",
+      "official sheet",
+      "printed sheet",
+      "document"
+    ],
+    "手指指着的一行数字": [
+      "pointing",
+      "index finger",
+      "marked line"
+    ],
+    "蛋白粉罐": [
+      "protein powder",
+      "jar of protein",
+      "jar"
+    ],
+    "坐在桌边的母亲": [
+      "elderly woman",
+      "older woman",
+      "mother"
+    ],
+    "抓住门框的手": [
+      "doorframe",
+      "door frame",
+      "gripping"
+    ],
+    "倒下的助行器": [
+      "walking frame",
+      "walker",
+      "tipped"
+    ],
+    "躺着的老人": [
+      "elderly person",
+      "older person",
+      "lying"
+    ],
+    "扶着他的年轻人": [
+      "younger person",
+      "helper",
+      "caregiver"
+    ],
+    "四个首尾相接的箭头": [
+      "four arrows",
+      "closed loop",
+      "arrows"
+    ],
+    "年轻人和老年人的对照": [
+      "young man",
+      "older man",
+      "same man"
+    ],
+    "迟疑的手": [
+      "hovering hand",
+      "hesitating hand",
+      "suspended hand"
+    ],
+    "家常饭菜": [
+      "home-cooked food",
+      "plate of food",
+      "food"
+    ],
+    "卧床": [
+      "bed",
+      "couch",
+      "lying"
+    ],
+    "骨折": [
+      "cast",
+      "bandage",
+      "plaster"
+    ],
+    "年龄线": [
+      "age line",
+      "age scale",
+      "age mark",
+      "marked age line"
+    ],
+    "纤维小段": [
+      "fibre segment",
+      "fibre fragment",
+      "short fibre",
+      "fibre piece"
+    ],
+    "红肌肉": [
+      "red muscle",
+      "red muscle bundle"
+    ],
+    "纤维": [
+      "fibre",
+      "fiber",
+      "fibre strand"
+    ],
+    "年龄": [
+      "age line",
+      "age mark",
+      "age"
+    ],
+    "纤维小段碎片": [
+      "fibre fragment"
+    ],
+    "松散肌纤维": [
+      "loose muscle fibres",
+      "loose red muscle fibres",
+      "loose fibres"
+    ],
+    "氨基酸": [
+      "amino acid",
+      "amino-acid",
+      "amino acids",
+      "amino-acid specks"
+    ],
+    "盾牌": [
+      "shield"
+    ],
+    "皮肤": [
+      "skin"
+    ],
+    "墙": [
+      "wall"
+    ],
+    "篮子": [
+      "basket"
+    ],
+    "闸门": [
+      "gate",
+      "hatch"
+    ],
+    "腹部": [
+      "abdomen",
+      "belly",
+      "abdominal"
+    ],
+    "胸": [
+      "chest"
+    ],
+    "肺": [
+      "lung",
+      "lungs"
+    ],
+    "头发": [
+      "hair",
+      "hairstyle"
+    ],
+    "表情": [
+      "expression",
+      "facial expression",
+      "face"
+    ],
+    "空位": [
+      "socket",
+      "hollow",
+      "dent",
+      "empty space"
+    ],
+    "屏障": [
+      "barrier",
+      "screen wall"
+    ],
+    "通道口": [
+      "channel",
+      "entrance",
+      "opening",
+      "gateway",
+      "stomach and intestine"
+    ],
+    "刻度": [
+      "scale mark",
+      "ruler",
+      "graduation",
+      "tick mark",
+      "marked height",
+      "marked scale"
+    ],
+    "储物箱": [
+      "box",
+      "storage box",
+      "chest"
+    ],
+    "新生组织": [
+      "new tissue",
+      "growing tissue"
+    ],
+    "能量条": [
+      "energy bar",
+      "battery bar",
+      "level bar",
+      "bar",
+      "meter bar"
+    ],
+    "文件夹": [
+      "folder"
+    ],
+    "褪色": [
+      "fading",
+      "faded",
+      "losing colour",
+      "paler"
+    ],
+    "安静不动": [
+      "sitting quietly",
+      "barely moving",
+      "still"
+    ]
+  }
+}

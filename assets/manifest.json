@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "skill_version": "2.21.0",
+  "files": [
+    {
+      "path": "assets/reference/style-ref-wb-sketch-cream-colour-rich.png",
+      "sha256": "b5b75d9c8d53c03132ef18780d79d072affb1162ff11162b660c10f3e97aa87b",
+      "bytes": 3498379,
+      "role": "wb-sketch-cream 风格参考图（出图 --ref-image 用）",
+      "required": true
+    },
+    {
+      "path": "assets/reference/style-ref-wb-single-ink.png",
+      "sha256": "49f200b49978053d6c6e2d5f47385c23584335bff45e480c3e0274a8121aee59",
+      "bytes": 1437546,
+      "role": "单色线稿风格参考图",
+      "required": true
+    },
+    {
+      "path": "assets/reference/cover-base-3x4.png",
+      "sha256": "e51dc6780bab38456836b5ec6ccfc62a3312fafc0134cecddea9394011ae162c",
+      "bytes": 329705,
+      "role": "封面底图模板（无文字通用版，make_cover_cards.py 用）",
+      "required": true
+    },
+    {
+      "path": "vendor/assets/drawing-hand.png",
+      "sha256": "80a5d73ce6245d1dbd16f4d3361c9915508f9f3ccb772182050c0fa3aa8fcde3",
+      "bytes": 746576,
+      "role": "笔尖手部素材（渲染器默认 hand_source）",
+      "required": true
+    }
+  ]
+}

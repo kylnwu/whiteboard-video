@@ -1,0 +1,133 @@
+{
+  "_说明": [
+    "出图提示词源文件 **schema v2** —— 由 AGENT（hermes-agent）填写，脚本只做校验+拼装。",
+    "",
+    "═══════════════════════════════════════════════════════════════",
+    "⚠️ v2 为什么改：v1 让 agent 自由写一整段提示词，",
+    "   结果它把抽象叙事（情绪、关系、因果）原样塞进去，",
+    "   而生图模型只认「主体+动作+场景+镜头」这种具象描述 → 跑偏。",
+    "   v2 强制**逐槽位填写**，抽象词不许进画面槽位（校验会拦）。",
+    "═══════════════════════════════════════════════════════════════",
+    "",
+    "流程：1) agent 填本文件 → 2) 校验（硬拦）→ 3) 脚本拼装成英文提示词 → 4) 出图",
+    "校验命令：python scripts/gen_prompts.py --from-json <本文件> --out prompts.txt",
+    "",
+    "──── 每条 entry 的字段 ────",
+    "  text            = 这一幕的文案（照抄分镜里的，一个字都别改写）",
+    "  key_action      = 这句最关键的中文动作词，**必须逐字出现在 text 里**",
+    "                    例：立 / 站 / 靠 / 推 / 转 / 重复 / 跨 / 扛",
+    "  subject         = 主体：谁 / 什么，有几个（≤12 词）",
+    "  action          = 可见动作：正在做什么。必须是「眼睛能看见的动作」，",
+    "                    不能是抽象词。❌「努力奋斗」✅「双臂撑住沉重的箱子上方」",
+    "  posture         = 身体姿态：具体的、可画的状态（≤15 词）",
+    "                    立 → standing upright, feet planted flat on the ground",
+    "  relationship    = 关系：主体之间 / 主体与物之间的关系，**用可见动作表达**",
+    "                    ❌「依赖」 ✅「one figure leaning heavily on another」",
+    "  environment     = 场景环境：在哪、背景有什么（≤10 词）",
+    "                    ⚠️ 只能写文案里提到过的环境（校验会查）",
+    "  shot            = 镜头：close / medium / wide + 平视或俯视",
+    "                    例：wide shot, eye level",
+    "  emotion_visual  = 情绪的视觉表达：**只用姿态/光影暗示**",
+    "                    ❌「焦虑不安」✅「shoulders slumped, head lowered」",
+    "  must_include    = 必须出现的元素（中文短语，**必须逐字出现在 text 里**）",
+    "  must_not_include= 明确不要出现的东西（防脑补）",
+    "  intent          = 这幅画为什么对得上这句（中文说明，≤25 字）",
+    "  mood             = 画面**整体氛围**（色调/空气感）",
+    "                     ⚠️ 跟 emotion_visual 区别：",
+    "                     emotion_visual = 单个主体的情绪（用姿态表达）",
+    "                     mood            = 整幅画面的气氛（氛围/色调）",
+    "  why              = 一句话**画面决策理由**（人看的，复盘用）",
+    "                     ⚠️ 跟 intent 区别：",
+    "                     intent = 对应原文哪一句（机器校验用，反向校验表的锚点）",
+    "                     why    = 为什么这么画（人看的）",
+    "",
+    "──── 多画面模式（--panels N）────",
+    "  entry 里用 panels 数组，每个 panel 填上面那套字段（不含 text/key_action，",
+    "  那两个在 entry 层），各 panel 主体不能雷同。",
+    "",
+    "──── 分镜四条铁律（参考方案）────",
+    "  ① 一格只承载一个核心视觉动作 —— 塞多件事就拆格，或用简洁符号概括",
+    "  ② 首尾对照 —— 同一张脸只换姿态（立住 ↔ 瘫坐不起；被推着走 ↔ 独自前行）",
+    "  ③ 抽象概念 → 几何符号（齿轮/圆环箭头/流程轨道/台阶），符号必须简洁线条",
+    "  ④ 人物造型锁死 —— 同一文案所有格子同一人：成年商务人士、统一着装、比例一致",
+    "",
+    "──── 会被硬拦的情况 ────",
+    "  ⭐ 比喻画成字面物（参考方案，最重要的一条）",
+    "     文案有「打鸡血/主心骨/挑起来/盘子做大」→ 画面出现",
+    "     「针管/脊椎骨/扁担/盘子」→ 直接报错",
+    "     已画对的样子：打鸡血→独自前行；主心骨→双脚站稳；",
+    "                   挑起来→主持活动；盘子做大→台阶",
+    "",
+    "  ① key_action 不在 text 里",
+    "  ② posture 没体现 key_action 的姿态（词典不匹配）",
+    "  ③ must_include 的元素不在 text 里（= 脑补了文案没有的东西）",
+    "  ④ action / posture / environment 里出现抽象词（没翻译成可画的东西）",
+    "  ⑤ environment 提到文案里没有的环境（除非在通用白名单里）",
+    "  ⑥ 各 panel 主体雷同",
+    "  ⑦ 缺必填字段"
+  ],
+  "_schema": 2,
+  "entries": [
+    {
+      "text": "第一道坎，主心骨要立住。",
+      "key_action": "立",
+      "panels": [
+        {
+          "subject": "a single person standing tall and straight",
+          "action": "planting both feet firmly and holding the body upright",
+          "posture": "standing upright and vertical, feet planted flat on the ground, shoulders squared",
+          "relationship": "the figure standing independently on its own, not touching anything else",
+          "environment": "empty plain ground, no other objects",
+          "shot": "medium shot, eye level",
+          "emotion_visual": "steady and still, level gaze, calm posture",
+          "must_include": [
+            "立住"
+          ],
+          "must_not_include": [
+            "leaning on anything",
+            "sitting",
+            "lying down",
+            "other people"
+          ],
+          "intent": "主心骨要立住"
+        },
+        {
+          "subject": "a tall upright stone pillar",
+          "action": "standing perfectly vertical, unmoved and cannot be pushed over",
+          "posture": "perfectly vertical and rigid, firmly planted in the ground",
+          "relationship": "the pillar standing on its own, separate from any figure",
+          "environment": "empty plain ground",
+          "shot": "wide shot, eye level",
+          "emotion_visual": "immovable, solid, unshakeable",
+          "must_include": [
+            "立住"
+          ],
+          "must_not_include": [
+            "tilted pillar",
+            "fallen pillar",
+            "people pushing it"
+          ],
+          "intent": "立住 = 不可倒"
+        },
+        {
+          "subject": "a person standing alone in the centre of an open space",
+          "action": "holding a firm upright stance with both feet apart",
+          "posture": "upright and balanced, weight evenly on both feet",
+          "relationship": "alone, with empty space on every side",
+          "environment": "wide empty ground with nothing around",
+          "shot": "wide shot, eye level",
+          "emotion_visual": "quiet, still, level gaze, relaxed shoulders",
+          "must_include": [
+            "立住"
+          ],
+          "must_not_include": [
+            "crowd",
+            "supporting others",
+            "being pushed"
+          ],
+          "intent": "自己立住，不靠人"
+        }
+      ]
+    }
+  ]
+}

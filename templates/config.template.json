@@ -1,0 +1,16 @@
+{
+  "_comment": "复制本文件到 ~/.whiteboard-video/config.json 后填入真实凭据。出图与配音是两把不同的 key，不可混用。",
+  "image": {
+    "api_key": "<你的出图网关 key，sk-sp- 开头>",
+    "base_url": "https://token-plan.cn-beijing.maas.aliyuncs.com",
+    "model": "qwen-image-3.0-pro",
+    "llm_model": ""
+  },
+  "tts": {
+    "api_key": "<你的 DashScope 付费 key，sk- 开头>",
+    "base_url": "https://dashscope.aliyuncs.com/api/v1",
+    "model": "cosyvoice-v3.5-plus",
+    "voice_id": "<CosyVoice 音色 ID，例如 cosyvoice-v3.5-plus-<你的音色名>-<hash>>",
+    "voices_file": ""
+  }
+}

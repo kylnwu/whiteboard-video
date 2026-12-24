@@ -1,0 +1,250 @@
+{
+  "_说明": "按画风实测的体检基线（墨迹/笔数/上色）。**只做体检参考，不是 pass/fail 判据**。判图看表达层+观感层，见 references/image-judgement-standard.md。",
+  "_measured_at": "2026-12-19 20:58:09",
+  "_source": "work/style-baseline/images（本地实测样本，不含个人路径）",
+  "_sample_size_warning": "每套画风样本 < 5 张 ⇒ 区间只能作粗略参考，不得作为判定依据。要当判据用，先按 §0x05 校准（当前已暂停）。",
+  "styles": {
+    "wb-blueprint-tech": {
+      "n": 2,
+      "ink_pct": {
+        "min": 12.69,
+        "max": 17.33,
+        "median": 15.01
+      },
+      "color_pct": {
+        "min": 38.73,
+        "max": 84.87,
+        "median": 61.8
+      },
+      "strokes": {
+        "min": 5992,
+        "max": 11634,
+        "median": 8813
+      },
+      "files": [
+        "baseline-wb-blueprint-tech-01.png",
+        "baseline-wb-blueprint-tech-02.png"
+      ]
+    },
+    "wb-fantasy-story": {
+      "n": 2,
+      "ink_pct": {
+        "min": 11.72,
+        "max": 13.9,
+        "median": 12.81
+      },
+      "color_pct": {
+        "min": 62.68,
+        "max": 79.06,
+        "median": 70.87
+      },
+      "strokes": {
+        "min": 6743,
+        "max": 8207,
+        "median": 7475
+      },
+      "files": [
+        "baseline-wb-fantasy-story-01.png",
+        "baseline-wb-fantasy-story-02.png"
+      ]
+    },
+    "wb-ink-notes": {
+      "n": 2,
+      "ink_pct": {
+        "min": 13.44,
+        "max": 16.46,
+        "median": 14.95
+      },
+      "color_pct": {
+        "min": 53.73,
+        "max": 65.22,
+        "median": 59.47
+      },
+      "strokes": {
+        "min": 4422,
+        "max": 4677,
+        "median": 4549
+      },
+      "files": [
+        "baseline-wb-ink-notes-01.png",
+        "baseline-wb-ink-notes-02.png"
+      ]
+    },
+    "wb-nature-organic": {
+      "n": 2,
+      "ink_pct": {
+        "min": 15.53,
+        "max": 19.51,
+        "median": 17.52
+      },
+      "color_pct": {
+        "min": 54.93,
+        "max": 74.52,
+        "median": 64.72
+      },
+      "strokes": {
+        "min": 7773,
+        "max": 8810,
+        "median": 8291
+      },
+      "files": [
+        "baseline-wb-nature-organic-01.png",
+        "baseline-wb-nature-organic-02.png"
+      ]
+    },
+    "wb-notion-minimal": {
+      "n": 2,
+      "ink_pct": {
+        "min": 14.57,
+        "max": 14.58,
+        "median": 14.57
+      },
+      "color_pct": {
+        "min": 31.08,
+        "max": 68.51,
+        "median": 49.8
+      },
+      "strokes": {
+        "min": 4542,
+        "max": 7433,
+        "median": 5987
+      },
+      "files": [
+        "baseline-wb-notion-minimal-01.png",
+        "baseline-wb-notion-minimal-02.png"
+      ]
+    },
+    "wb-retro-pixel": {
+      "n": 2,
+      "ink_pct": {
+        "min": 8.45,
+        "max": 14.23,
+        "median": 11.34
+      },
+      "color_pct": {
+        "min": 69.8,
+        "max": 85.73,
+        "median": 77.77
+      },
+      "strokes": {
+        "min": 4277,
+        "max": 7223,
+        "median": 5750
+      },
+      "files": [
+        "baseline-wb-retro-pixel-01.png",
+        "baseline-wb-retro-pixel-02.png"
+      ]
+    },
+    "wb-screen-print": {
+      "n": 2,
+      "ink_pct": {
+        "min": 13.63,
+        "max": 14.95,
+        "median": 14.29
+      },
+      "color_pct": {
+        "min": 53.38,
+        "max": 63.84,
+        "median": 58.61
+      },
+      "strokes": {
+        "min": 6167,
+        "max": 6747,
+        "median": 6457
+      },
+      "files": [
+        "baseline-wb-screen-print-01.png",
+        "baseline-wb-screen-print-02.png"
+      ]
+    },
+    "wb-sketch-cream": {
+      "n": 2,
+      "ink_pct": {
+        "min": 14.02,
+        "max": 15.5,
+        "median": 14.76
+      },
+      "color_pct": {
+        "min": 60.63,
+        "max": 73.3,
+        "median": 66.97
+      },
+      "strokes": {
+        "min": 7883,
+        "max": 10900,
+        "median": 9391
+      },
+      "files": [
+        "baseline-wb-sketch-cream-01.png",
+        "baseline-wb-sketch-cream-02.png"
+      ]
+    },
+    "wb-vector-flat": {
+      "n": 2,
+      "ink_pct": {
+        "min": 14.22,
+        "max": 15.29,
+        "median": 14.75
+      },
+      "color_pct": {
+        "min": 57.83,
+        "max": 82.85,
+        "median": 70.34
+      },
+      "strokes": {
+        "min": 5360,
+        "max": 7835,
+        "median": 6597
+      },
+      "files": [
+        "baseline-wb-vector-flat-01.png",
+        "baseline-wb-vector-flat-02.png"
+      ]
+    },
+    "wb-watercolor-warm": {
+      "n": 2,
+      "ink_pct": {
+        "min": 16.76,
+        "max": 21.3,
+        "median": 19.03
+      },
+      "color_pct": {
+        "min": 68.69,
+        "max": 80.24,
+        "median": 74.47
+      },
+      "strokes": {
+        "min": 13880,
+        "max": 14993,
+        "median": 14436
+      },
+      "files": [
+        "baseline-wb-watercolor-warm-01.png",
+        "baseline-wb-watercolor-warm-02.png"
+      ]
+    },
+    "xhs-sticker-cream": {
+      "n": 2,
+      "ink_pct": {
+        "min": 15.76,
+        "max": 17.26,
+        "median": 16.51
+      },
+      "color_pct": {
+        "min": 56.94,
+        "max": 66.42,
+        "median": 61.68
+      },
+      "strokes": {
+        "min": 8111,
+        "max": 8908,
+        "median": 8509
+      },
+      "files": [
+        "baseline-xhs-sticker-cream-01.png",
+        "baseline-xhs-sticker-cream-02.png"
+      ]
+    }
+  }
+}

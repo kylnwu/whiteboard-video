@@ -1,0 +1,8 @@
+.venv/
+work/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+config.json
+voices.json
