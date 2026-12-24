@@ -43,6 +43,14 @@ def main() -> int:
     for issue in h["issues"]:
         print(f"      ⚠️ {issue}")
 
+    tc = wb_config.tts_config()
+    voice_ready = bool(tc["voice_id"])
+    print(f"[{'OK' if voice_ready else 'INFO'}] 配音音色: "
+          f"{'已配置 ' + tc['voice_id'][:48] if voice_ready else '未配置（cosyvoice-v3.5-plus 无系统音色，须先创建）'}")
+    if not voice_ready:
+        print("      → python scripts/voice_setup.py --list 或 --audio ref.wav --prefix myvoice")
+        print("      → 详见 references/voice-creation-guide.md")
+
     missing = [d for d in DEPS if importlib.util.find_spec(d) is None]
     print(f"[{'OK' if not missing else 'INFO'}] 第三方依赖: "
           f"{'全部就绪' if not missing else '缺 ' + ', '.join(missing)}")
@@ -74,6 +82,9 @@ def main() -> int:
         step += 1
     if not h["exists"] or h["issues"]:
         print(f"{step}. 复制 {wb_config.TEMPLATE_PATH} → {h['config_path']} 并填 key")
+        step += 1
+    if h["tts_key"] and not voice_ready:
+        print(f"{step}. python scripts/voice_setup.py --list        # 创建/选取 CosyVoice 自定义音色")
         step += 1
     print(f"{step}. python scripts/wb.py plan --text-file script.txt --work work/demo  # 不花钱")
     return 0 if ok else 1

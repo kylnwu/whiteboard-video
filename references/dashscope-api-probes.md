@@ -207,10 +207,14 @@ error_message: [cosyvoice:]Engine return error code: 418
 注意 `http_code: 44` 和 `error code: 418` 是**两个不同的码**——外层是 SDK
 的映射，内层才是服务端真因。看内层。
 
-**预置音色**（`longxiaochun` 等）在这个 key 上全部 418，
-**不要在预置音色上浪费时间，直接用克隆音色。**
+**预置音色**（`longxiaochun` 等）在这个 key 上全部 418 —— 官方音色列表已确认：
+`cosyvoice-v3.5-plus` / `cosyvoice-v3.5-flash` **不支持系统音色**，必须先创建复刻或设计音色。
+**不要在预置音色上浪费时间，直接用自定义音色。**
 
-### 音色 ID 从哪来
+### 音色怎么创建、ID 从哪来
+
+创建渠道（控制台零代码 / `scripts/voice_setup.py` 自动化）、音频要求与 418 排障见
+`references/voice-creation-guide.md`。下面仅记本 skill 读取 `voice_id` 的取值链：
 
 `scripts/tts.py` 的取值链：
 

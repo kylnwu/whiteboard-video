@@ -1,5 +1,5 @@
 {
-  "_comment": "复制本文件到 ~/.whiteboard-video/config.json 后填入真实凭据。出图与配音是两把不同的 key，不可混用。",
+  "_comment": "复制本文件到 ~/.whiteboard-video/config.json 后填入真实凭据。出图与配音是两把不同的 key，不可混用。voice_id 需先在百炼创建 CosyVoice 自定义音色：python scripts/voice_setup.py --list / --audio / --design（详见 references/voice-creation-guide.md）。",
   "image": {
     "api_key": "<你的出图网关 key，sk-sp- 开头>",
     "base_url": "https://token-plan.cn-beijing.maas.aliyuncs.com",

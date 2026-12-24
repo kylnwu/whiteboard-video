@@ -144,6 +144,19 @@ ENV_PY="<skill目录>/.venv/bin/python"
 `~/.whiteboard-video/voices.json`，用 `active_voice` 指定当前音色。所有凭据支持环境变量覆盖：
 `BAILIAN_TOKEN_PLAN_API_KEY` / `DASHSCOPE_API_KEY` / `WHITEBOARD_VOICE_ID`。
 
+**`voice_id` 怎么获得？** `cosyvoice-v3.5-plus` 不支持系统音色，必须先创建自定义音色：
+
+```bash
+python scripts/voice_setup.py --list                            # 查已有音色
+python scripts/voice_setup.py --audio ref.wav --prefix myvoice  # 10~20 秒本人朗读音频复刻（CosyVoice 免费）
+# 或不用录音：python scripts/voice_setup.py --design \
+#   --voice-prompt "沉稳的中年男性，音色低沉浑厚" \
+#   --preview-text "各位听众朋友们大家好，欢迎收听本期节目" --prefix announcer
+```
+
+也可以在百炼控制台「声音复刻 / 声音设计」零代码创建后复制 `voice_id`。参考音频规格、录音建议、
+控制台点击路径与 418 排障详见 [音色创建指南](references/voice-creation-guide.md)。
+
 ### 4. 跑第一条视频
 
 ```bash

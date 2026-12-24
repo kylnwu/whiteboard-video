@@ -20,7 +20,7 @@ changelog: 见 `references/changelog.md`（按版本倒序；**规则以 SKILL.m
 | 用途 | 获取/配置 | 环境变量 |
 |---|---|---|
 | 出图（token-plan 网关，`sk-sp-...`） | 阿里云百炼 TokenPlan 套餐 | `BAILIAN_TOKEN_PLAN_API_KEY` |
-| 配音（DashScope 付费 key，`sk-...`）+ CosyVoice 克隆音色 | 阿里云百炼控制台 | `DASHSCOPE_API_KEY` |
+| 配音（DashScope 付费 key，`sk-...`）+ CosyVoice 自定义音色 | 阿里云百炼控制台（**音色须先创建，见下方步骤 6**） | `DASHSCOPE_API_KEY` |
 
 ## 安装后第一步（依赖自动安装 + 不花钱冒烟自检）
 
@@ -44,7 +44,17 @@ python scripts/fetch_assets.py --base-url <资源根 URL>   # 或设 WHITEBOARD_
 # 5) 复制配置模板并填两把 key（也可直接用环境变量）
 #    ~/.whiteboard-video/config.json
 cp templates/config.template.json ~/.whiteboard-video/config.json
+
+# 6) 创建 CosyVoice 自定义音色（cosyvoice-v3.5-plus 没有系统音色，必须先建）
+python scripts/voice_setup.py --list                            # 先看账号里有没有现成音色
+python scripts/voice_setup.py --audio ref.wav --prefix myvoice  # 用 10~20 秒本人朗读音频复刻
+# 或没有录音：python scripts/voice_setup.py --design --voice-prompt "沉稳的中年男声" \
+#   --preview-text "各位听众朋友们大家好，欢迎收听本期节目" --prefix announcer
 ```
+
+> **音色获取**：也可在阿里云百炼控制台「声音复刻 / 声音设计」零代码创建并复制 `voice_id`；
+> 音频要求、控制台步骤、配置写法与 418 排障见 `references/voice-creation-guide.md`。
+> 脚本会自动把 `voice_id` 写入 `config.json`（可用 `--no-save` 关闭）。
 
 > **图片资源外置**：`assets/manifest.json` 列出 4 张 PNG 的相对路径与 SHA-256；
 > 它们不随技能包分发，由 `scripts/fetch_assets.py` 下载回原相对路径，

@@ -1,5 +1,6 @@
 {
   "version": "1.0",
+  "_comment": "voice_id 需先在阿里云百炼创建复刻或设计音色；可用 python scripts/voice_setup.py --audio ref.wav --prefix myvoice 自动创建并写入，详见 references/voice-creation-guide.md。",
   "active_voice": "my_voice",
   "voices": {
     "my_voice": {

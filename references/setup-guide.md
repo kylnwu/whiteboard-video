@@ -48,7 +48,7 @@ python scripts/wb.py --doctor          # ③ 用 ENV_PY 复检，直到必要项
 | 系统 Python | Windows `winget` 自动入 PATH；macOS `/opt/homebrew/bin/python3` 或 `/usr/local/bin/python3`；Linux `/usr/bin/python3` | — | 只用于 bootstrap（建 venv），**不要直接跑流水线** |
 | 系统 ffmpeg / ffprobe | Windows `winget` 自动入 PATH；手动解压建议 `C:\ffmpeg\bin`；macOS `/opt/homebrew/bin` 或 `/usr/local/bin`；Linux `/usr/bin` | 加入 PATH 即可 | 音频拼接与 `ffprobe` 量时长依赖 |
 | 配置文件 | `~/.whiteboard-video/config.json` | `WHITEBOARD_CONFIG=<绝对路径>` | 两把 key 严格分离 |
-| 音色库 | `<SKILL_DIR>/userdata/voices.json` 或 `~/.whiteboard-video/voices.json` | `WHITEBOARD_VOICES_FILE=<绝对路径>` | 用 `active_voice` 指定当前音色 |
+| 音色库 | `<SKILL_DIR>/userdata/voices.json` 或 `~/.whiteboard-video/voices.json` | `WHITEBOARD_VOICES_FILE=<绝对路径>` | 用 `active_voice` 指定当前音色；**音色本身的创建方法见 §6** |
 | 运行产物 | `<SKILL_DIR>/work/<项目名>/`，交付物在 `work/outputs/` | `wb.py --work <路径>` | 运行时生成，不随技能包分发 |
 
 ### 2.2 代码内部如何引用路径（不需要改任何配置）
@@ -176,3 +176,17 @@ python scripts/fetch_assets.py --base-url <资源根 URL>          # 下载并�
 脚本用标准库实现，**只下载图片、不下代码、不改任何引用**：按 `manifest.json` 把文件原子写入
 原相对路径（如 `vendor/assets/drawing-hand.png`），全部代码零改动即可识别。
 成功时末行打印 `ASSETS_READY=1`。
+
+---
+
+## 6. 音色创建（配音前置）
+
+`cosyvoice-v3.5-plus` 没有系统音色，必须先用下面任一渠道创建自定义音色，拿到 `voice_id` 才能配音：
+
+- **控制台零代码**：阿里云百炼控制台 → 选中 CosyVoice-v3.5-Plus → 立即运行并授权 →
+  右上角音色名称 →「复刻音色」（10~20 秒本人朗读音频）或「设计音色」（自然语言描述）。CosyVoice 创建免费。
+- **脚本自动化**：`python scripts/voice_setup.py --list` 查已有音色；
+  `--audio ref.wav --prefix myvoice` 复刻；`--design --voice-prompt "..." --preview-text "..." --prefix ...` 设计。
+  成功后自动把 `voice_id` 写入 `config.json`，末行打印 `VOICE_READY=1`。
+
+音频要求、录音建议、配置写法与 418 等故障处理见 `references/voice-creation-guide.md`。
